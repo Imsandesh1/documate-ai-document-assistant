@@ -1,0 +1,17 @@
+# DocuMate direct dependencies (tested on Python 3.12.10, Windows)
+
+# Core UI
+streamlit==1.68.0
+
+# PDF text extraction
+pymupdf==2.3
+
+# Embeddings & local vector store
+sentence-transformers==6.3.0
+chromadb==1.5.9
+
+# Local LLM client (connects to local Ollama server)
+ollama==0.6.5
+
+# Automated testing
+pytest==9.2.0
